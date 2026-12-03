@@ -1,0 +1,20 @@
+{
+  "narrative_and_original_captions": {
+    "opening": 59,
+    "exclusion": 73,
+    "lives": 92,
+    "wartime": 161,
+    "repeal": 111,
+    "legacy": 62,
+    "sources": 12
+  },
+  "all_counted_words_by_page": {
+    "continuous_timeline": 1157
+  },
+  "counted_total": 1157,
+  "displayed_on_website": false,
+  "bibliography_annotation_words": 405,
+  "limit": 1200,
+  "audio_video_seconds": 0,
+  "method": "Counted from generated HTML. Includes original prose, captions, bibliography annotations, credit explanations, bylines, navigation, footer and viewer controls. Excludes headings, timeline dates, source citations and IDs, and quotations. Hyphenated compounds count as one. Alternative image text and HTML metadata are not displayed prose. Counts are kept in this review record at the user\u2019s request."
+}
