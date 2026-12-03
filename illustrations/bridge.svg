@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
+  <circle class="art-pale" cx="240" cy="144" r="116"/>
+  <circle class="art-sun art-rise" cx="240" cy="86" r="27"/>
+  <g class="art-cloud"><path class="art-draw art-cloud-line" pathLength="1" d="M305 90H382C397 90 397 72 383 72H375C376 54 350 52 346 69C332 64 325 73 328 81H305"/></g>
+  <path class="art-mountain-back art-rise" d="M61 228C100 210 113 154 141 157C167 160 173 199 207 217V253H61ZM280 232C316 208 334 171 356 176C382 182 388 216 423 231V253H280Z"/>
+  <path class="art-bridge-fill" d="M56 232C116 232 150 134 240 134S364 232 424 232V252H384C350 252 322 168 240 168S130 252 96 252H56Z"/>
+  <path class="art-draw art-bridge-line" pathLength="1" d="M56 232C116 232 150 134 240 134S364 232 424 232M96 252C130 252 158 168 240 168S350 252 384 252"/>
+  <path class="art-draw art-fine" pathLength="1" d="M58 217C115 217 148 116 240 116S365 217 422 217M83 213V229M121 186V204M157 151V169M197 125V143M240 116V134M283 125V143M323 151V169M359 186V204M397 213V229"/>
+  <path class="art-draw art-jade-line art-river" pathLength="1" d="M153 256H215M231 256H327M117 274H250M273 274H362"/>
+  <g class="art-connection"><circle cx="240" cy="126" r="5"/><circle cx="240" cy="126" r="12" class="art-connection-ring"/></g>
+</svg>

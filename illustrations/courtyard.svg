@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" aria-hidden="true" focusable="false">
+  <circle class="art-pale" cx="279" cy="140" r="115"/>
+  <circle class="art-sun art-rise" cx="354" cy="86" r="24"/>
+  <g class="art-cloud"><path class="art-draw art-cloud-line" pathLength="1" d="M50 93H143C161 93 160 71 145 71H136C138 51 107 47 103 68C89 60 77 71 80 82H50"/></g>
+  <path class="art-mountain-back art-rise" d="M291 214C322 186 332 137 354 140C378 142 382 191 413 208V242H291Z"/>
+  <g class="art-house art-rise">
+    <path class="art-wall" d="M96 140H345V242H96Z"/>
+    <path class="art-roof" d="M73 144Q104 137 126 106H315Q335 137 367 144Z"/>
+    <path class="art-draw art-roof-ridge" pathLength="1" d="M117 104H324M73 144Q103 155 129 155H311Q339 155 367 144"/>
+    <path class="art-screen" d="M190 166H253V242H190Z"/>
+    <path class="art-draw art-lattice" pathLength="1" d="M221 166V242M198 178H213V193H198ZM230 178H245V193H230ZM198 201H213V216H198ZM230 201H245V216H230Z"/>
+    <path class="art-lattice" d="M119 170H169V211H119ZM119 191H169M144 170V211M274 170H324V211H274ZM274 191H324M299 170V211"/>
+    <path class="art-draw art-fine" pathLength="1" d="M179 242H264M175 250H268M60 260H416"/>
+  </g>
+  <path class="art-draw art-jade-line" pathLength="1" d="M391 242V177M391 209Q371 211 371 192Q391 191 391 209M391 193Q411 194 411 175Q391 175 391 193"/>
+</svg>
